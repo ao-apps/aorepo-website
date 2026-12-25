@@ -128,8 +128,9 @@ along with aorepo.  If not, see <https://www.gnu.org/licenses/>.
       </snapshots>
     </repository>
     <repository>
-      <id>aorepo-repository-snapshots</id>
-      <url>https://aorepo.org/maven2/</url>
+      <id>aoapps-snapshots</id>
+      <name>AOApps Snapshot Repository</name>
+      <url>https://snapshots.maven.aoapps.com/</url>
       <releases>
         <enabled>false</enabled>
       </releases>
